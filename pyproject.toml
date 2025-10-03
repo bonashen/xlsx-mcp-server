@@ -30,6 +30,13 @@ classifiers = [
   "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 
+[project.urls]
+homepage = "https://github.com/bonashen/xlsx-mcp-server" 
+repository = "https://github.com/bonashen/xlsx-mcp-server"  
+documentation = "https://github.com/bonashen/xlsx-mcp-server/blob/main/README.md" 
+issue-tracker = "https://github.com/bonashen/xlsx-mcp-server/issues"
+changelog = "https://github.com/bonashen/xlsx-mcp-server/blob/main/CHANGELOG.md"
+
 
 
 [project.scripts]
